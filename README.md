@@ -103,7 +103,7 @@ artificial_intelligence:
 ### `stats --theme=dark-red`
 
 <div align="center">
-  <img height="165" src="[https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false](https://github-readme-stats.vercel.app/api?username=VOTRE_PSEUDO&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false)" />
+  <img height="165" src="[https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false](https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false)" />
   <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false](https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false)" />
 </div>
 
