@@ -1,8 +1,7 @@
-<!-- ==================== BANNIÈRE ANIMÉE (WAVE) ==================== -->
 <div align="center">
 
-  <!-- 1. Ta pièce maîtresse : MOUHIB en LED rouges animées -->
-  <img src="./assets/header-led.svg" width="100%" alt="MOUHIB LED Header" />
+  <!-- 1. Ta pièce maîtresse : Nom complet en LED rouges animées -->
+  <img src="./assets/header-led.svg" width="100%" alt="Mohamed Mouhib Trabelsi LED Header" />
 
   <br/><br/>
 
@@ -13,9 +12,12 @@
     <img src="./assets/supcom.png" alt="SUP'COM" height="55" />
   </p>
 
+  <!-- 3. Texte dynamique façon terminal (root@mohamed-mouhib) -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF2A2A&center=true&vCenter=true&width=750&lines=root%40mohamed-mouhib:~%23+whoami;Double+Degree+Student+%40+T%C3%A9l%C3%A9com+SudParis+%26+SUP'COM;Passionate+about+Cyber+Defense+%26+AI+Security" alt="Typing SVG" />
+
   <br/>
 
-  <!-- 3. Badges de contact épurés -->
+  <!-- 4. Badges de contact épurés -->
   <p align="center">
     <a href="https://www.linkedin.com/in/mouhib-trabelsi-54699935a" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Mohamed_Mouhib_Trabelsi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=ff2a2a&labelColor=0d1117" alt="LinkedIn" />
@@ -36,10 +38,10 @@
 ## 👨‍💻 About Me
 
 ```bash
-* 0x2026a (HEAD -> main) 🎓 Double Degree Engineering Student at Télécom SudParis
-* 0x2025b (origin/main)  🎓 ICT Engineering Student at SUP'COM (Higher School of Communications of Tunis)
-* 0x2024c (interests)    🔐 Passionate about Computer Networks, Cybersecurity & Artificial Intelligence
-* 0x2023d (mission)      🤖 Combining Networking, Penetration Testing, Cyber Defense & AI Security to build secure systems
+- 0x2026a (HEAD -> main) 🎓 Double Degree Engineering Student at Télécom SudParis
+- 0x2025b (origin/main)  🎓 ICT Engineering Student at SUP'COM (Higher School of Communications of Tunis)
+- 0x2024c (interests)    🔐 Passionate about Computer Networks, Cybersecurity & Artificial Intelligence
+- 0x2023d (mission)      🤖 Combining Networking, Penetration Testing, Cyber Defense & AI Security to build secure systems
 ```
 
 > I am an ICT Engineering student passionate about **Computer Networks**, **Cybersecurity**, and **Artificial Intelligence**. My main interests include network security, penetration testing, cyber defense, AI Security, and the development of intelligent solutions to address modern cybersecurity challenges.
@@ -48,70 +50,40 @@
 
 ## 🛠️ Technical Skills
 
+<!-- Bandeau défilant conservé (comme sur ta photo) -->
 <div align="center">
   <img src="./assets/skills-animated.svg" width="100%" alt="Animated Tech Stack" />
 </div>
 
 <br/>
 
-### `stack ls ~/stack | wc -l 23`
+<!-- Nouveau GIF flottant avec tes vrais logos et leurs noms en dessous -->
+<div align="center">
+  <img src="./assets/stack-animated.gif" width="100%" alt="Animated Floating Tech Stack" />
+</div>
 
-<p align="center">
-  <!-- Ligne 1 : Languages & Frameworks -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="46" height="46" alt="HTML5" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="46" height="46" alt="CSS3" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://en.cppreference.com/w/c"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="46" height="46" alt="C" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://isocpp.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="46" height="46" alt="C++" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.php.net/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="46" height="46" alt="PHP" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="46" height="46" alt="Python" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="46" height="46" alt="Bash" /></a>
-</p>
-
-<p align="center">
-  <!-- Ligne 2 : Frameworks & Tools -->
-  <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="46" height="46" alt="React" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.djangoproject.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="46" height="46" alt="Django" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://flask.palletsprojects.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="46" height="46" alt="Flask" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linux.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="46" height="46" alt="Linux" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="46" height="46" alt="Git" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="46" height="46" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://about.gitlab.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="46" height="46" alt="GitLab" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="46" height="46" alt="Docker" /></a>
-</p>
-
-<p align="center">
-  <!-- Ligne 3 : Cloud, Security & Networking -->
-  <a href="https://kubernetes.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="46" height="46" alt="Kubernetes" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://n8n.io/"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="46" height="46" alt="n8n" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.postman.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="46" height="46" alt="Postman" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.oracle.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="46" height="46" alt="Oracle" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/wazuh.png" width="46" height="46" alt="Wazuh" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/cisco-packet-tracer.png" width="46" height="46" alt="Cisco Packet Tracer" />
-</p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🎯 Areas of Interest
 
 ```yaml
 security:
-  - Cybersecurity & Cyber Defense
-  - Penetration Testing (Pentesting)
-  - Security Monitoring & Threat Detection (SIEM / Wazuh)
+- Cybersecurity & Cyber Defense
+- Penetration Testing (Pentesting)
+- Security Monitoring & Threat Detection (SIEM / Wazuh)
 
 networking:
-  - Computer Networks & Network Security
-  - Network Automation & Infrastructure
+- Computer Networks & Network Security
+- Network Automation & Infrastructure
 
 artificial_intelligence:
-  - Artificial Intelligence & Machine Learning
-  - AI Security
+- Artificial Intelligence & Machine Learning
+- AI Security
 ```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📊 GitHub Stats 
-
-
+## 📊 GitHub Stats
 
 <br/>
 
@@ -127,8 +99,6 @@ artificial_intelligence:
 </div>
 
 <br/>
-
-
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
