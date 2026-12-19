@@ -35,7 +35,7 @@
 * 0x2026a (HEAD -> main) 🎓 Double Degree Engineering Student at Télécom SudParis
 * 0x2025b (origin/main)  🎓 ICT Engineering Student at SUP'COM (Higher School of Communications of Tunis)
 * 0x2024c (interests)    🔐 Passionate about Computer Networks, Cybersecurity & Artificial Intelligence
-* 0x2023d (mission)      🤖 Combining Networking, Cyber Defense & AI Security to build secure systems
+* 0x2023d (mission)      🤖 Combining Networking, Penetration Testing, Cyber Defense & AI Security to build secure systems
 ```
 
 > I am an ICT Engineering student passionate about **Computer Networks**, **Cybersecurity**, and **Artificial Intelligence**. My main interests include network security, penetration testing, cyber defense, AI Security, and the development of intelligent solutions to address modern cybersecurity challenges.
