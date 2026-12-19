@@ -50,10 +50,7 @@
 
 ## 🛠️ Technical Skills
 
-<!-- Bandeau défilant conservé (comme sur ta photo) -->
-<div align="center">
-  <img src="./assets/skills-animated.svg" width="100%" alt="Animated Tech Stack" />
-</div>
+
 
 <br/>
 
