@@ -44,6 +44,10 @@
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+  <img src="./assets/skills-animated.svg" width="100%" alt="Animated Tech Stack" />
+</div> 
+
 #### 💻 Programming Languages
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=ff2a2a" alt="HTML5" />
