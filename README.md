@@ -1,6 +1,10 @@
 <!-- ==================== BANNIÈRE ANIMÉE (WAVE) ==================== -->
 <div align="center">
 
+  <!-- 1ère bannière : Vague Mohamed Mouhib Trabelsi -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=160&section=header&text=Mohamed%20Mouhib%20Trabelsi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ICT%20Engineering%20%7C%20Cybersecurity%20%7C%20Networking%20%7C%20AI%20Security&descAlignY=58&descSize=16" alt="Header Wave" />
+
+  <!-- 2ème bannière : MOUHIB en LED rouges animées -->
   <img src="./assets/header-led.svg" width="100%" alt="MOUHIB LED Header" />
 
   <!-- Logos des écoles -->
