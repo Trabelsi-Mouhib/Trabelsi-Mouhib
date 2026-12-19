@@ -1,7 +1,7 @@
 <!-- ==================== BANNIÈRE ANIMÉE (WAVE) ==================== -->
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=160&section=header&text=Mohamed%20Mouhib%20Trabelsi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ICT%20Engineering%20%7C%20Cybersecurity%20%7C%20Networking%20%7C%20AI%20Security&descAlignY=58&descSize=16" alt="Header Wave" />
+  <img src="./assets/header-led.svg" width="100%" alt="MOUHIB LED Header" />
 
   <!-- Logos des écoles -->
   <p align="center">
@@ -109,11 +109,9 @@ artificial_intelligence:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats 
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Trabelsi-Mouhib&theme=radical&no-frame=false&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies" />
-</div>
+
 
 <br/>
 
@@ -130,9 +128,7 @@ artificial_intelligence:
 
 <br/>
 
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Trabelsi-Mouhib&bg_color=0d1117&color=c9d1d9&line=ff2a2a&point=ffffff&area=true&area_color=ff2a2a&hide_border=false&border_color=30363d" alt="Activity Graph" />
-</div>
+
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
