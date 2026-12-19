@@ -85,8 +85,8 @@ artificial_intelligence:
 <br/>
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false" />
 </div>
 
 <br/>
@@ -106,6 +106,6 @@ artificial_intelligence:
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=FF2A2A&center=true&vCenter=true&width=750&lines=Always+learning%2C+building%2C+and+exploring+the+intersection+of+Networking%2C+Cybersecurity%2C+and+AI." alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=FF2A2A&center=true&vCenter=true&width=950&lines=Always+learning%2C+building%2C+and+exploring+the+intersection+of+Networking%2C+Cybersecurity%2C+and+AI." alt="Footer" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=100&section=footer" alt="Footer Wave" />
 </div>
