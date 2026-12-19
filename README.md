@@ -46,7 +46,9 @@
 
 <div align="center">
   <img src="./assets/skills-animated.svg" width="100%" alt="Animated Tech Stack" />
-</div> 
+</div>
+
+<br/>
 
 #### 💻 Programming Languages
 <p align="left">
@@ -107,19 +109,29 @@ artificial_intelligence:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Trophies
 
 <div align="center">
-  <!-- include_all_commits=true affiche le TOTAL des commits de toutes les années -->
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Trabelsi-Mouhib&theme=radical&no-frame=false&no-bg=false&margin-w=4&column=6" alt="GitHub Trophies" />
 </div>
 
 <br/>
 
 <div align="center">
-  <!-- Carte Streak (séries de commits en cours et totales) -->
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=Trabelsi-Mouhib&theme=dark&background=0d1117&border=30363d&stroke=ff2a2a&ring=ff2a2a&fire=ff2a2a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff2a2a&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Trabelsi-Mouhib&bg_color=0d1117&color=c9d1d9&line=ff2a2a&point=ffffff&area=true&area_color=ff2a2a&hide_border=false&border_color=30363d" alt="Activity Graph" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -131,6 +143,6 @@ artificial_intelligence:
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=C9D1D9&center=true&vCenter=true&width=750&lines=Always+learning%2C+building%2C+and+exploring+the+intersection+of+Networking%2C+Cybersecurity%2C+and+AI." alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=FF2A2A&center=true&vCenter=true&width=750&lines=Always+learning%2C+building%2C+and+exploring+the+intersection+of+Networking%2C+Cybersecurity%2C+and+AI." alt="Footer" />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=100&section=footer" alt="Footer Wave" />
 </div>

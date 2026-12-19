@@ -16,6 +16,13 @@
     </filter>
 
     
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a2a" stop-opacity="0" />
+      <stop offset="85%" stop-color="#ff2a2a" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ff2a2a" stop-opacity="0.75" />
+    </linearGradient>
+
+    
     <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0d1117" stop-opacity="1" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
@@ -24,6 +31,11 @@
       <stop offset="0%" stop-color="#0d1117" stop-opacity="0" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
     </linearGradient>
+
+    
+    <clipPath id="clipBox">
+      <rect width="900" height="180" rx="12" />
+    </clipPath>
 
     <style>
       .title {
@@ -57,6 +69,9 @@
       .pulse {
         animation: pulseGlow 2.5s ease-in-out infinite alternate;
       }
+      .radar-scan {
+        animation: scanMove 4s linear infinite;
+      }
       @keyframes scrollLeft {
         0%   { transform: translateX(0px); }
         100% { transform: translateX(-920px); }
@@ -69,79 +84,84 @@
         0%   { opacity: 0.6; }
         100% { opacity: 1; }
       }
+      @keyframes scanMove {
+        0%   { transform: translateY(-40px); }
+        100% { transform: translateY(190px); }
+      }
     </style>
   </defs>
 
-  
-  <rect width="900" height="180" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" />
+  <g clip-path="url(#clipBox)">
+    
+    <rect width="900" height="180" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5" />
 
-  
-  <text x="24" y="28" class="title pulse" filter="url(#glow)">&gt;_ ACTIVE_TECH_STACK.SYS // RUNNING</text>
-  <line x1="20" y1="40" x2="880" y2="40" stroke="#ff2a2a" stroke-opacity="0.3" stroke-width="1" />
+    
+    <text x="24" y="28" class="title pulse" filter="url(#glow)">&gt;_ ACTIVE_TECH_STACK.SYS // SCANNING</text>
+    <line x1="20" y1="40" x2="880" y2="40" stroke="#ff2a2a" stroke-opacity="0.3" stroke-width="1" />
 
-  
-  <g transform="translate(0, 58)">
-    <g class="row1">
-      
-      <g transform="translate(0,0)">
-        <rect class="pill-bg" x="0" y="0" width="90" height="36" /><text class="pill-text" x="45" y="18">HTML5</text>
-        <rect class="pill-bg" x="106" y="0" width="80" height="36" /><text class="pill-text" x="146" y="18">CSS3</text>
-        <rect class="pill-bg" x="202" y="0" width="110" height="36" /><text class="pill-text" x="257" y="18">JavaScript</text>
-        <rect class="pill-bg" x="328" y="0" width="55" height="36" /><text class="pill-text" x="355" y="18">C</text>
-        <rect class="pill-bg" x="399" y="0" width="65" height="36" /><text class="pill-text" x="431" y="18">C++</text>
-        <rect class="pill-bg" x="480" y="0" width="70" height="36" /><text class="pill-text" x="515" y="18">PHP</text>
-        <rect class="pill-bg" x="566" y="0" width="90" height="36" /><text class="pill-text" x="611" y="18">Python</text>
-        <rect class="pill-bg" x="672" y="0" width="75" height="36" /><text class="pill-text" x="709" y="18">Bash</text>
-        <rect class="pill-bg" x="763" y="0" width="80" height="36" /><text class="pill-text" x="803" y="18">React</text>
-        <rect class="pill-bg" x="859" y="0" width="110" height="36" /><text class="pill-text" x="914" y="18">Django</text>
-      </g>
-      
-      <g transform="translate(920,0)">
-        <rect class="pill-bg" x="0" y="0" width="90" height="36" /><text class="pill-text" x="45" y="18">HTML5</text>
-        <rect class="pill-bg" x="106" y="0" width="80" height="36" /><text class="pill-text" x="146" y="18">CSS3</text>
-        <rect class="pill-bg" x="202" y="0" width="110" height="36" /><text class="pill-text" x="257" y="18">JavaScript</text>
-        <rect class="pill-bg" x="328" y="0" width="55" height="36" /><text class="pill-text" x="355" y="18">C</text>
-        <rect class="pill-bg" x="399" y="0" width="65" height="36" /><text class="pill-text" x="431" y="18">C++</text>
-        <rect class="pill-bg" x="480" y="0" width="70" height="36" /><text class="pill-text" x="515" y="18">PHP</text>
-        <rect class="pill-bg" x="566" y="0" width="90" height="36" /><text class="pill-text" x="611" y="18">Python</text>
-        <rect class="pill-bg" x="672" y="0" width="75" height="36" /><text class="pill-text" x="709" y="18">Bash</text>
-        <rect class="pill-bg" x="763" y="0" width="80" height="36" /><text class="pill-text" x="803" y="18">React</text>
-        <rect class="pill-bg" x="859" y="0" width="110" height="36" /><text class="pill-text" x="914" y="18">Django</text>
-      </g>
-    </g>
-  </g>
-
-  
-  <g transform="translate(0, 114)">
-    <g class="row2">
-      
-      <g transform="translate(0,0)">
-        <rect class="pill-bg" x="0" y="0" width="80" height="36" /><text class="pill-text" x="40" y="18">Linux</text>
-        <rect class="pill-bg" x="96" y="0" width="85" height="36" /><text class="pill-text" x="138" y="18">Docker</text>
-        <rect class="pill-bg" x="197" y="0" width="115" height="36" /><text class="pill-text" x="254" y="18">Kubernetes</text>
-        <rect class="pill-bg" x="328" y="0" width="85" height="36" /><text class="pill-text" x="370" y="18">Wazuh</text>
-        <rect class="pill-bg" x="429" y="0" width="70" height="36" /><text class="pill-text" x="464" y="18">n8n</text>
-        <rect class="pill-bg" x="515" y="0" width="95" height="36" /><text class="pill-text" x="562" y="18">Postman</text>
-        <rect class="pill-bg" x="626" y="0" width="80" height="36" /><text class="pill-text" x="666" y="18">Oracle</text>
-        <rect class="pill-bg" x="722" y="0" width="75" height="36" /><text class="pill-text" x="759" y="18">Git</text>
-        <rect class="pill-bg" x="813" y="0" width="90" height="36" /><text class="pill-text" x="858" y="18">GitLab</text>
-      </g>
-      
-      <g transform="translate(920,0)">
-        <rect class="pill-bg" x="0" y="0" width="80" height="36" /><text class="pill-text" x="40" y="18">Linux</text>
-        <rect class="pill-bg" x="96" y="0" width="85" height="36" /><text class="pill-text" x="138" y="18">Docker</text>
-        <rect class="pill-bg" x="197" y="0" width="115" height="36" /><text class="pill-text" x="254" y="18">Kubernetes</text>
-        <rect class="pill-bg" x="328" y="0" width="85" height="36" /><text class="pill-text" x="370" y="18">Wazuh</text>
-        <rect class="pill-bg" x="429" y="0" width="70" height="36" /><text class="pill-text" x="464" y="18">n8n</text>
-        <rect class="pill-bg" x="515" y="0" width="95" height="36" /><text class="pill-text" x="562" y="18">Postman</text>
-        <rect class="pill-bg" x="626" y="0" width="80" height="36" /><text class="pill-text" x="666" y="18">Oracle</text>
-        <rect class="pill-bg" x="722" y="0" width="75" height="36" /><text class="pill-text" x="759" y="18">Git</text>
-        <rect class="pill-bg" x="813" y="0" width="90" height="36" /><text class="pill-text" x="858" y="18">GitLab</text>
+    
+    <g transform="translate(0, 58)">
+      <g class="row1">
+        <g transform="translate(0,0)">
+          <rect class="pill-bg" x="0" y="0" width="90" height="36" /><text class="pill-text" x="45" y="18">HTML5</text>
+          <rect class="pill-bg" x="106" y="0" width="80" height="36" /><text class="pill-text" x="146" y="18">CSS3</text>
+          <rect class="pill-bg" x="202" y="0" width="110" height="36" /><text class="pill-text" x="257" y="18">JavaScript</text>
+          <rect class="pill-bg" x="328" y="0" width="55" height="36" /><text class="pill-text" x="355" y="18">C</text>
+          <rect class="pill-bg" x="399" y="0" width="65" height="36" /><text class="pill-text" x="431" y="18">C++</text>
+          <rect class="pill-bg" x="480" y="0" width="70" height="36" /><text class="pill-text" x="515" y="18">PHP</text>
+          <rect class="pill-bg" x="566" y="0" width="90" height="36" /><text class="pill-text" x="611" y="18">Python</text>
+          <rect class="pill-bg" x="672" y="0" width="75" height="36" /><text class="pill-text" x="709" y="18">Bash</text>
+          <rect class="pill-bg" x="763" y="0" width="80" height="36" /><text class="pill-text" x="803" y="18">React</text>
+          <rect class="pill-bg" x="859" y="0" width="110" height="36" /><text class="pill-text" x="914" y="18">Django</text>
+        </g>
+        <g transform="translate(920,0)">
+          <rect class="pill-bg" x="0" y="0" width="90" height="36" /><text class="pill-text" x="45" y="18">HTML5</text>
+          <rect class="pill-bg" x="106" y="0" width="80" height="36" /><text class="pill-text" x="146" y="18">CSS3</text>
+          <rect class="pill-bg" x="202" y="0" width="110" height="36" /><text class="pill-text" x="257" y="18">JavaScript</text>
+          <rect class="pill-bg" x="328" y="0" width="55" height="36" /><text class="pill-text" x="355" y="18">C</text>
+          <rect class="pill-bg" x="399" y="0" width="65" height="36" /><text class="pill-text" x="431" y="18">C++</text>
+          <rect class="pill-bg" x="480" y="0" width="70" height="36" /><text class="pill-text" x="515" y="18">PHP</text>
+          <rect class="pill-bg" x="566" y="0" width="90" height="36" /><text class="pill-text" x="611" y="18">Python</text>
+          <rect class="pill-bg" x="672" y="0" width="75" height="36" /><text class="pill-text" x="709" y="18">Bash</text>
+          <rect class="pill-bg" x="763" y="0" width="80" height="36" /><text class="pill-text" x="803" y="18">React</text>
+          <rect class="pill-bg" x="859" y="0" width="110" height="36" /><text class="pill-text" x="914" y="18">Django</text>
+        </g>
       </g>
     </g>
-  </g>
 
-  
-  <rect x="0" y="41" width="60" height="138" fill="url(#fadeLeft)" />
-  <rect x="840" y="41" width="60" height="138" fill="url(#fadeRight)" />
+    
+    <g transform="translate(0, 114)">
+      <g class="row2">
+        <g transform="translate(0,0)">
+          <rect class="pill-bg" x="0" y="0" width="80" height="36" /><text class="pill-text" x="40" y="18">Linux</text>
+          <rect class="pill-bg" x="96" y="0" width="85" height="36" /><text class="pill-text" x="138" y="18">Docker</text>
+          <rect class="pill-bg" x="197" y="0" width="115" height="36" /><text class="pill-text" x="254" y="18">Kubernetes</text>
+          <rect class="pill-bg" x="328" y="0" width="85" height="36" /><text class="pill-text" x="370" y="18">Wazuh</text>
+          <rect class="pill-bg" x="429" y="0" width="70" height="36" /><text class="pill-text" x="464" y="18">n8n</text>
+          <rect class="pill-bg" x="515" y="0" width="95" height="36" /><text class="pill-text" x="562" y="18">Postman</text>
+          <rect class="pill-bg" x="626" y="0" width="80" height="36" /><text class="pill-text" x="666" y="18">Oracle</text>
+          <rect class="pill-bg" x="722" y="0" width="75" height="36" /><text class="pill-text" x="759" y="18">Git</text>
+          <rect class="pill-bg" x="813" y="0" width="90" height="36" /><text class="pill-text" x="858" y="18">GitLab</text>
+        </g>
+        <g transform="translate(920,0)">
+          <rect class="pill-bg" x="0" y="0" width="80" height="36" /><text class="pill-text" x="40" y="18">Linux</text>
+          <rect class="pill-bg" x="96" y="0" width="85" height="36" /><text class="pill-text" x="138" y="18">Docker</text>
+          <rect class="pill-bg" x="197" y="0" width="115" height="36" /><text class="pill-text" x="254" y="18">Kubernetes</text>
+          <rect class="pill-bg" x="328" y="0" width="85" height="36" /><text class="pill-text" x="370" y="18">Wazuh</text>
+          <rect class="pill-bg" x="429" y="0" width="70" height="36" /><text class="pill-text" x="464" y="18">n8n</text>
+          <rect class="pill-bg" x="515" y="0" width="95" height="36" /><text class="pill-text" x="562" y="18">Postman</text>
+          <rect class="pill-bg" x="626" y="0" width="80" height="36" /><text class="pill-text" x="666" y="18">Oracle</text>
+          <rect class="pill-bg" x="722" y="0" width="75" height="36" /><text class="pill-text" x="759" y="18">Git</text>
+          <rect class="pill-bg" x="813" y="0" width="90" height="36" /><text class="pill-text" x="858" y="18">GitLab</text>
+        </g>
+      </g>
+    </g>
+
+    
+    <rect x="0" y="41" width="60" height="138" fill="url(#fadeLeft)" />
+    <rect x="840" y="41" width="60" height="138" fill="url(#fadeRight)" />
+
+    
+    <rect class="radar-scan" x="0" y="0" width="900" height="28" fill="url(#scanGrad)" />
+  </g>
 </svg>
