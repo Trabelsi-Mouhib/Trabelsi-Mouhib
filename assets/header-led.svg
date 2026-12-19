@@ -1,204 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="190" viewBox="0 0 900 190">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="210" viewBox="0 0 900 210">
   <defs>
     
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <pattern id="pixelGrid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" x="1" y="1" rx="1.5" fill="#140505" />
+    </pattern>
+
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050505" />
-      <stop offset="100%" stop-color="#120303" />
+      <stop offset="50%" stop-color="#110404" />
+      <stop offset="100%" stop-color="#050505" />
     </linearGradient>
 
     
-    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="0.8" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
 
+    <clipPath id="clipBox">
+      <rect width="900" height="210" rx="14" />
+    </clipPath>
+
     <style>
-      .led {
-        fill: #ff1e1e;
-        rx: 2;
-        ry: 2;
-        transform-box: fill-box;
-        transform-origin: center;
+      .name {
+        font-family: 'Courier New', Consolas, monospace;
+        font-size: 46px;
+        font-weight: 900;
+        fill: #ff2a2a;
+        letter-spacing: 3px;
+        text-anchor: middle;
       }
-      /* 4 groupes d'animation décalés pour recréer l'effet scatter / rebuild */
-      .m1 { animation: matrixA 6s ease-in-out infinite; }
-      .m2 { animation: matrixB 6s ease-in-out infinite; }
-      .m3 { animation: matrixC 6s ease-in-out infinite; }
-      .m4 { animation: matrixD 6s ease-in-out infinite; }
-
-      .noise {
-        fill: #ff1e1e;
-        rx: 2;
-        ry: 2;
-        animation: noiseFlicker 6s ease-in-out infinite;
-      }
-      .noise2 {
-        fill: #990000;
-        rx: 2;
-        ry: 2;
-        animation: noiseFlicker2 6s ease-in-out infinite;
-      }
-
       .sub {
-        font-family: 'Courier New', monospace;
+        font-family: 'Courier New', Consolas, monospace;
         font-size: 16px;
         font-weight: 700;
-        fill: #e6edf3;
-        letter-spacing: 1px;
-        animation: textFade 6s ease-in-out infinite;
+        fill: #f0f6fc;
+        letter-spacing: 0.8px;
+        text-anchor: middle;
       }
       .loc {
-        font-family: 'Courier New', monospace;
-        font-size: 13px;
+        font-family: 'Courier New', Consolas, monospace;
+        font-size: 14px;
+        font-weight: 700;
         fill: #ff4d4d;
         letter-spacing: 1.5px;
-        animation: textFade 6s ease-in-out infinite;
+        text-anchor: middle;
       }
 
-      @keyframes matrixA {
-        0%, 10%   { opacity: 0.12; transform: scale(0.4); fill: #4a0000; }
-        25%       { opacity: 0.9;  transform: scale(1.05); fill: #ff3b3b; }
-        40%, 75%  { opacity: 1;    transform: scale(1); fill: #ff1e1e; }
-        88%       { opacity: 0.35; transform: scale(0.6); fill: #800000; }
-        100%      { opacity: 0.12; transform: scale(0.4); fill: #4a0000; }
-      }
-      @keyframes matrixB {
-        0%, 14%   { opacity: 0.08; transform: scale(0.35); fill: #330000; }
-        30%       { opacity: 1;    transform: scale(1.08); fill: #ff4d4d; }
-        45%, 78%  { opacity: 1;    transform: scale(1); fill: #ff1e1e; }
-        90%       { opacity: 0.25; transform: scale(0.5); fill: #660000; }
-        100%      { opacity: 0.08; transform: scale(0.35); fill: #330000; }
-      }
-      @keyframes matrixC {
-        0%, 18%   { opacity: 0.15; transform: scale(0.5); fill: #4a0000; }
-        34%       { opacity: 0.95; transform: scale(1.05); fill: #ff2a2a; }
-        48%, 72%  { opacity: 1;    transform: scale(1); fill: #ff1e1e; }
-        85%       { opacity: 0.2;  transform: scale(0.45); fill: #550000; }
-        100%      { opacity: 0.15; transform: scale(0.5); fill: #4a0000; }
-      }
-      @keyframes matrixD {
-        0%, 22%   { opacity: 0.1;  transform: scale(0.3); fill: #2b0000; }
-        38%       { opacity: 1;    transform: scale(1.06); fill: #ff3b3b; }
-        50%, 80%  { opacity: 1;    transform: scale(1); fill: #ff1e1e; }
-        92%       { opacity: 0.2;  transform: scale(0.4); fill: #4a0000; }
-        100%      { opacity: 0.1;  transform: scale(0.3); fill: #2b0000; }
-      }
+      /* Blocs de pixels noirs qui découvrent le texte puis disparaissent totalement */
+      .m1 { fill: #070303; animation: veilFade1 6.5s steps(1) infinite; }
+      .m2 { fill: #070303; animation: veilFade2 6.5s steps(1) infinite; }
+      .m3 { fill: #070303; animation: veilFade3 6.5s steps(1) infinite; }
 
-      /* Pixels parasites rouges qui apparaissent quand le texte se décompose */
-      @keyframes noiseFlicker {
-        0%, 15%   { opacity: 0.85; }
-        30%, 72%  { opacity: 0.04; }
-        85%, 100% { opacity: 0.85; }
+      /* Pixels rouges scintillants sur l'arrière-plan */
+      .px1 { fill: #ff1e1e; rx: 1.5; animation: blink1 4s ease-in-out infinite; }
+      .px2 { fill: #880000; rx: 1.5; animation: blink2 5s ease-in-out infinite; }
+      .px3 { fill: #ff3b3b; rx: 1.5; animation: blink3 3.2s ease-in-out infinite; }
+
+      @keyframes veilFade1 {
+        0%, 6%    { opacity: 1; }
+        12%       { opacity: 0.5; }
+        18%, 85%  { opacity: 0; }
+        93%, 100% { opacity: 1; }
       }
-      @keyframes noiseFlicker2 {
-        0%, 10%   { opacity: 0.65; }
-        25%, 78%  { opacity: 0.02; }
-        90%, 100% { opacity: 0.65; }
+      @keyframes veilFade2 {
+        0%, 10%   { opacity: 1; }
+        18%       { opacity: 0.45; }
+        25%, 83%  { opacity: 0; }
+        91%, 100% { opacity: 1; }
       }
-      @keyframes textFade {
-        0%, 15%   { opacity: 0.25; }
-        35%, 80%  { opacity: 1; }
-        95%, 100% { opacity: 0.25; }
+      @keyframes veilFade3 {
+        0%, 14%   { opacity: 1; }
+        22%       { opacity: 0.4; }
+        30%, 87%  { opacity: 0; }
+        95%, 100% { opacity: 1; }
+      }
+      @keyframes blink1 {
+        0%, 100% { opacity: 0.08; }
+        50%      { opacity: 0.75; }
+      }
+      @keyframes blink2 {
+        0%, 100% { opacity: 0.6; }
+        45%      { opacity: 0.05; }
+      }
+      @keyframes blink3 {
+        0%, 100% { opacity: 0.1; }
+        60%      { opacity: 0.85; }
       }
     </style>
   </defs>
 
-  
-  <rect width="900" height="190" rx="12" fill="url(#bg)" stroke="#2c0b0b" stroke-width="1.5" />
+  <g clip-path="url(#clipBox)">
+    
+    <rect width="900" height="210" fill="url(#bgGrad)" />
+    <rect width="900" height="210" fill="url(#pixelGrid)" />
 
-  
-  <g transform="translate(150, 26)">
-    <rect class="noise" x="28" y="14" width="12" height="12" />
-    <rect class="noise2" x="70" y="42" width="12" height="12" />
-    <rect class="noise" x="123" y="28" width="12" height="12" />
-    <rect class="noise2" x="165" y="56" width="12" height="12" />
-    <rect class="noise" x="218" y="14" width="12" height="12" />
-    <rect class="noise2" x="260" y="70" width="12" height="12" />
-    <rect class="noise" x="313" y="0" width="12" height="12" />
-    <rect class="noise2" x="355" y="28" width="12" height="12" />
-    <rect class="noise" x="408" y="56" width="12" height="12" />
-    <rect class="noise2" x="450" y="14" width="12" height="12" />
-    <rect class="noise" x="503" y="42" width="12" height="12" />
-    <rect class="noise2" x="545" y="70" width="12" height="12" />
-    <rect class="noise" x="14" y="70" width="12" height="12" />
-    <rect class="noise2" x="190" y="0" width="12" height="12" />
-    <rect class="noise" x="380" y="42" width="12" height="12" />
-    <rect class="noise2" x="475" y="84" width="12" height="12" />
+    
+    <g>
+      <rect class="px1" x="25" y="13" width="10" height="10" />
+      <rect class="px2" x="73" y="37" width="10" height="10" />
+      <rect class="px3" x="133" y="13" width="10" height="10" />
+      <rect class="px1" x="49" y="97" width="10" height="10" />
+      <rect class="px2" x="13" y="157" width="10" height="10" />
+      <rect class="px3" x="109" y="169" width="10" height="10" />
+      <rect class="px1" x="205" y="145" width="10" height="10" />
+      <rect class="px2" x="265" y="25" width="10" height="10" />
+      <rect class="px3" x="349" y="13" width="10" height="10" />
+      <rect class="px1" x="433" y="181" width="10" height="10" />
+      <rect class="px2" x="517" y="13" width="10" height="10" />
+      <rect class="px3" x="589" y="25" width="10" height="10" />
+      <rect class="px1" x="685" y="13" width="10" height="10" />
+      <rect class="px2" x="745" y="49" width="10" height="10" />
+      <rect class="px3" x="805" y="13" width="10" height="10" />
+      <rect class="px1" x="865" y="37" width="10" height="10" />
+      <rect class="px2" x="829" y="109" width="10" height="10" />
+      <rect class="px3" x="757" y="157" width="10" height="10" />
+      <rect class="px1" x="841" y="181" width="10" height="10" />
+      <rect class="px2" x="661" y="169" width="10" height="10" />
+      <rect class="px3" x="541" y="181" width="10" height="10" />
+      <rect class="px1" x="313" y="181" width="10" height="10" />
+    </g>
+
+    
+    <text x="450" y="96" class="name" filter="url(#softGlow)">MOHAMED MOUHIB TRABELSI</text>
+    <line x1="140" y1="118" x2="760" y2="118" stroke="#ff2a2a" stroke-opacity="0.6" stroke-width="1.5" />
+    <text x="450" y="148" class="sub">ICT Engineering Student • Cybersecurity | Networking | AI Security</text>
+    <text x="450" y="176" class="loc">■ Télécom SudParis &amp; SUP'COM</text>
+
+    
+    <g>
+      <rect class="m1" x="95" y="54" width="120" height="52" />
+      <rect class="m3" x="215" y="54" width="120" height="52" />
+      <rect class="m2" x="335" y="54" width="120" height="52" />
+      <rect class="m1" x="455" y="54" width="120" height="52" />
+      <rect class="m3" x="575" y="54" width="120" height="52" />
+      <rect class="m2" x="695" y="54" width="120" height="52" />
+
+      <rect class="m2" x="115" y="128" width="135" height="60" />
+      <rect class="m1" x="250" y="128" width="135" height="60" />
+      <rect class="m3" x="385" y="128" width="135" height="60" />
+      <rect class="m2" x="520" y="128" width="135" height="60" />
+      <rect class="m1" x="655" y="128" width="135" height="60" />
+    </g>
+
+    
+    <rect width="900" height="210" rx="14" fill="none" stroke="#3a0d0d" stroke-width="1.5" />
   </g>
-
-  
-  <g transform="translate(150, 26)" filter="url(#neon)">
-    
-    <g transform="translate(0,0)">
-      <rect class="led m1" x="0" y="0" width="12" height="12" /><rect class="led m2" x="56" y="0" width="12" height="12" />
-      <rect class="led m3" x="0" y="14" width="12" height="12" /><rect class="led m4" x="14" y="14" width="12" height="12" /><rect class="led m1" x="42" y="14" width="12" height="12" /><rect class="led m3" x="56" y="14" width="12" height="12" />
-      <rect class="led m2" x="0" y="28" width="12" height="12" /><rect class="led m4" x="28" y="28" width="12" height="12" /><rect class="led m1" x="56" y="28" width="12" height="12" />
-      <rect class="led m1" x="0" y="42" width="12" height="12" /><rect class="led m3" x="56" y="42" width="12" height="12" />
-      <rect class="led m4" x="0" y="56" width="12" height="12" /><rect class="led m2" x="56" y="56" width="12" height="12" />
-      <rect class="led m3" x="0" y="70" width="12" height="12" /><rect class="led m1" x="56" y="70" width="12" height="12" />
-      <rect class="led m2" x="0" y="84" width="12" height="12" /><rect class="led m4" x="56" y="84" width="12" height="12" />
-    </g>
-
-    
-    <g transform="translate(95,0)">
-      <rect class="led m2" x="14" y="0" width="12" height="12" /><rect class="led m3" x="28" y="0" width="12" height="12" /><rect class="led m1" x="42" y="0" width="12" height="12" />
-      <rect class="led m4" x="0" y="14" width="12" height="12" /><rect class="led m2" x="56" y="14" width="12" height="12" />
-      <rect class="led m1" x="0" y="28" width="12" height="12" /><rect class="led m3" x="56" y="28" width="12" height="12" />
-      <rect class="led m3" x="0" y="42" width="12" height="12" /><rect class="led m4" x="56" y="42" width="12" height="12" />
-      <rect class="led m2" x="0" y="56" width="12" height="12" /><rect class="led m1" x="56" y="56" width="12" height="12" />
-      <rect class="led m4" x="0" y="70" width="12" height="12" /><rect class="led m2" x="56" y="70" width="12" height="12" />
-      <rect class="led m1" x="14" y="84" width="12" height="12" /><rect class="led m4" x="28" y="84" width="12" height="12" /><rect class="led m3" x="42" y="84" width="12" height="12" />
-    </g>
-
-    
-    <g transform="translate(190,0)">
-      <rect class="led m3" x="0" y="0" width="12" height="12" /><rect class="led m1" x="56" y="0" width="12" height="12" />
-      <rect class="led m1" x="0" y="14" width="12" height="12" /><rect class="led m4" x="56" y="14" width="12" height="12" />
-      <rect class="led m4" x="0" y="28" width="12" height="12" /><rect class="led m2" x="56" y="28" width="12" height="12" />
-      <rect class="led m2" x="0" y="42" width="12" height="12" /><rect class="led m3" x="56" y="42" width="12" height="12" />
-      <rect class="led m1" x="0" y="56" width="12" height="12" /><rect class="led m4" x="56" y="56" width="12" height="12" />
-      <rect class="led m3" x="0" y="70" width="12" height="12" /><rect class="led m2" x="56" y="70" width="12" height="12" />
-      <rect class="led m4" x="14" y="84" width="12" height="12" /><rect class="led m1" x="28" y="84" width="12" height="12" /><rect class="led m3" x="42" y="84" width="12" height="12" />
-    </g>
-
-    
-    <g transform="translate(285,0)">
-      <rect class="led m4" x="0" y="0" width="12" height="12" /><rect class="led m2" x="56" y="0" width="12" height="12" />
-      <rect class="led m2" x="0" y="14" width="12" height="12" /><rect class="led m3" x="56" y="14" width="12" height="12" />
-      <rect class="led m1" x="0" y="28" width="12" height="12" /><rect class="led m4" x="56" y="28" width="12" height="12" />
-      <rect class="led m3" x="0" y="42" width="12" height="12" /><rect class="led m1" x="14" y="42" width="12" height="12" /><rect class="led m4" x="28" y="42" width="12" height="12" /><rect class="led m2" x="42" y="42" width="12" height="12" /><rect class="led m1" x="56" y="42" width="12" height="12" />
-      <rect class="led m2" x="0" y="56" width="12" height="12" /><rect class="led m3" x="56" y="56" width="12" height="12" />
-      <rect class="led m4" x="0" y="70" width="12" height="12" /><rect class="led m1" x="56" y="70" width="12" height="12" />
-      <rect class="led m1" x="0" y="84" width="12" height="12" /><rect class="led m2" x="56" y="84" width="12" height="12" />
-    </g>
-
-    
-    <g transform="translate(380,0)">
-      <rect class="led m1" x="14" y="0" width="12" height="12" /><rect class="led m3" x="28" y="0" width="12" height="12" /><rect class="led m4" x="42" y="0" width="12" height="12" />
-      <rect class="led m2" x="28" y="14" width="12" height="12" />
-      <rect class="led m4" x="28" y="28" width="12" height="12" />
-      <rect class="led m1" x="28" y="42" width="12" height="12" />
-      <rect class="led m3" x="28" y="56" width="12" height="12" />
-      <rect class="led m2" x="28" y="70" width="12" height="12" />
-      <rect class="led m4" x="14" y="84" width="12" height="12" /><rect class="led m1" x="28" y="84" width="12" height="12" /><rect class="led m3" x="42" y="84" width="12" height="12" />
-    </g>
-
-    
-    <g transform="translate(475,0)">
-      <rect class="led m2" x="0" y="0" width="12" height="12" /><rect class="led m4" x="14" y="0" width="12" height="12" /><rect class="led m1" x="28" y="0" width="12" height="12" /><rect class="led m3" x="42" y="0" width="12" height="12" />
-      <rect class="led m3" x="0" y="14" width="12" height="12" /><rect class="led m2" x="56" y="14" width="12" height="12" />
-      <rect class="led m1" x="0" y="28" width="12" height="12" /><rect class="led m4" x="56" y="28" width="12" height="12" />
-      <rect class="led m4" x="0" y="42" width="12" height="12" /><rect class="led m1" x="14" y="42" width="12" height="12" /><rect class="led m3" x="28" y="42" width="12" height="12" /><rect class="led m2" x="42" y="42" width="12" height="12" />
-      <rect class="led m2" x="0" y="56" width="12" height="12" /><rect class="led m1" x="56" y="56" width="12" height="12" />
-      <rect class="led m3" x="0" y="70" width="12" height="12" /><rect class="led m4" x="56" y="70" width="12" height="12" />
-      <rect class="led m1" x="0" y="84" width="12" height="12" /><rect class="led m2" x="14" y="84" width="12" height="12" /><rect class="led m4" x="28" y="84" width="12" height="12" /><rect class="led m3" x="42" y="84" width="12" height="12" />
-    </g>
-  </g>
-
-  
-  <text x="450" y="148" text-anchor="middle" class="sub">ICT Engineering Student • Cybersecurity | Networking | AI Security</text>
-  <text x="450" y="172" text-anchor="middle" class="loc">■ Télécom SudParis &amp; SUP'COM</text>
 </svg>

@@ -1,31 +1,31 @@
 <!-- ==================== BANNIÈRE ANIMÉE (WAVE) ==================== -->
 <div align="center">
 
-  <!-- 1ère bannière : Vague Mohamed Mouhib Trabelsi -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=160&section=header&text=Mohamed%20Mouhib%20Trabelsi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ICT%20Engineering%20%7C%20Cybersecurity%20%7C%20Networking%20%7C%20AI%20Security&descAlignY=58&descSize=16" alt="Header Wave" />
-
-  <!-- 2ème bannière : MOUHIB en LED rouges animées -->
+  <!-- 1. Ta pièce maîtresse : MOUHIB en LED rouges animées -->
   <img src="./assets/header-led.svg" width="100%" alt="MOUHIB LED Header" />
 
-  <!-- Logos des écoles -->
+  <br/><br/>
+
+  <!-- 2. Les deux logos d'écoles, bien espacés -->
   <p align="center">
-    <img src="./assets/telecom-sudparis.png" alt="Télécom SudParis" height="65" />
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <img src="./assets/supcom.png" alt="SUP'COM" height="65" />
+    <img src="./assets/telecom-sudparis.png" alt="Télécom SudParis" height="55" />
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="./assets/supcom.png" alt="SUP'COM" height="55" />
   </p>
 
-  <!-- Texte animé façon terminal -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF2A2A&center=true&vCenter=true&width=750&lines=root%40mohamed-mouhib:~%23+whoami;Double+Degree+Student+%40+T%C3%A9l%C3%A9com+SudParis+%26+SUP'COM;Passionate+about+Cyber+Defense+%26+AI+Security" alt="Typing SVG" />
+  <br/>
 
-  <!-- Badges de contact -->
+  <!-- 3. Badges de contact épurés -->
   <p align="center">
     <a href="https://www.linkedin.com/in/mouhib-trabelsi-54699935a" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Mohamed_Mouhib_Trabelsi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=ff2a2a&labelColor=0d1117" alt="LinkedIn" />
     </a>
+    &nbsp;
     <a href="mailto:trabelsimouhib54@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=ff2a2a&labelColor=0d1117" alt="Email" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=Trabelsi-Mouhib&label=PROFILE+VIEWS&color=ff2a2a&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
+    &nbsp;
+    <img src="https://komarev.com/ghpvc/?username=Trabelsi-Mouhib&label=VIEWS&color=ff2a2a&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
   </p>
 
 </div>
