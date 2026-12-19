@@ -1,7 +1,9 @@
-<!-- ==================== BANNIÈRE ANIMÉE (STYLE TERMINAL) ==================== -->
+<!-- ==================== BANNIÈRE ANIMÉE (WAVE) ==================== -->
 <div align="center">
 
-  <!-- Logos des écoles en haut (Double diplôme en premier) -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=160&section=header&text=Mohamed%20Mouhib%20Trabelsi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ICT%20Engineering%20%7C%20Cybersecurity%20%7C%20Networking%20%7C%20AI%20Security&descAlignY=58&descSize=16" alt="Header Wave" />
+
+  <!-- Logos des écoles -->
   <p align="center">
     <img src="./assets/telecom-sudparis.png" alt="Télécom SudParis" height="65" />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -9,7 +11,7 @@
   </p>
 
   <!-- Texte animé façon terminal -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FF2A2A&center=true&vCenter=true&width=750&lines=root%40mohamed-mouhib:~%23+whoami;Mohamed+Mouhib+Trabelsi;ICT+Engineering+%7C+Double+Degree+Student;Cybersecurity+%7C+Networking+%7C+AI+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF2A2A&center=true&vCenter=true&width=750&lines=root%40mohamed-mouhib:~%23+whoami;Double+Degree+Student+%40+T%C3%A9l%C3%A9com+SudParis+%26+SUP'COM;Passionate+about+Cyber+Defense+%26+AI+Security" alt="Typing SVG" />
 
   <!-- Badges de contact -->
   <p align="center">
@@ -24,9 +26,10 @@
 
 </div>
 
----
+<!-- Séparateur rouge animé -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### `about git log --graph`
+## 👨‍💻 About Me
 
 ```bash
 * 0x2026a (HEAD -> main) 🎓 Double Degree Engineering Student at Télécom SudParis
@@ -37,9 +40,9 @@
 
 > I am an ICT Engineering student passionate about **Computer Networks**, **Cybersecurity**, and **Artificial Intelligence**. My main interests include network security, penetration testing, cyber defense, AI Security, and the development of intelligent solutions to address modern cybersecurity challenges.
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### `stack ls -la /skills`
+## 🛠️ Technical Skills
 
 #### 💻 Programming Languages
 <p align="left">
@@ -79,9 +82,9 @@
   <img src="./assets/cisco-packet-tracer.png" alt="Cisco Packet Tracer" height="32" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### `cat /etc/areas_of_interest`
+## 🎯 Areas of Interest
 
 ```yaml
 security:
@@ -98,25 +101,32 @@ artificial_intelligence:
   - AI Security
 ```
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### `stats --theme=dark-red`
+## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
+  <!-- include_all_commits=true affiche le TOTAL des commits de toutes les années -->
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trabelsi-Mouhib&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&icon_color=ff2a2a&border_color=30363d&hide_border=false" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trabelsi-Mouhib&layout=compact&bg_color=0d1117&title_color=ff2a2a&text_color=c9d1d9&border_color=30363d&hide_border=false" />
 </div>
 
----
+<br/>
 
-### `snake --contributions`
+<div align="center">
+  <!-- Carte Streak (séries de commits en cours et totales) -->
+  <img src="https://streak-stats.demolab.com?user=Trabelsi-Mouhib&theme=dark&background=0d1117&border=30363d&stroke=ff2a2a&ring=ff2a2a&fire=ff2a2a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff2a2a&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub Streak" />
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🐍 Contributions
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Trabelsi-Mouhib/Trabelsi-Mouhib/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </div>
 
----
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=C9D1D9&center=true&vCenter=true&width=750&lines=Always+learning%2C+building%2C+and+exploring+the+intersection+of+Networking%2C+Cybersecurity%2C+and+AI." alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6b0000,100:ff2a2a&height=100&section=footer" alt="Footer Wave" />
 </div>
